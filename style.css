@@ -37,17 +37,30 @@ img { max-width: 100%; height: auto; display: block; }
 .nav a:hover, .nav a:focus { color: #007acc; }
 .site-header .btn { padding: 8px 18px; font-size: 16px; }
 
-/* Hero: SVG blended over a blue tint */
+/* Hero: cropped SVG composition blended over a blue tint, white cover keeps the text side clean */
 .hero {
   min-height: 78vh; display: flex; align-items: center;
-  background-color: #eaf4fb;
-  background-image: url(assets/hero.svg), linear-gradient(135deg, #ffffff 0%, #d6eaf8 100%);
-  background-size: cover, cover; background-position: center right, center;
-  background-blend-mode: multiply, normal;
+  background-color: #fff;
+  background-repeat: no-repeat;
+  background-blend-mode: normal, multiply, normal;
+  background-image: linear-gradient(90deg, #fff 0%, #fff 51%, rgba(255,255,255,0) 57%), url(assets/hero.svg), linear-gradient(135deg, #ffffff 0%, #d6eaf8 100%);
+  background-size: 100% 100%, 36vw auto, cover; background-position: 0 0, right 3vw center, center;
 }
-.hero-inner { padding-top: 80px; padding-bottom: 80px; }
-.hero h1 { font-size: clamp(36px, 5.5vw, 64px); line-height: 1.1; margin: 0 0 24px; max-width: 760px; color: #111; }
-.lead { font-size: clamp(18px, 2vw, 22px); max-width: 680px; color: #333; margin: 0 0 32px; }
+.hero-inner { width: 100%; padding-top: 80px; padding-bottom: 80px; }
+.hero h1 { font-size: clamp(36px, 5.5vw, 64px); line-height: 1.1; margin: 0 0 24px; color: #111; }
+.lead { font-size: clamp(18px, 2vw, 22px); color: #333; margin: 0 0 32px; }
+.hero h1, .lead { max-width: min(640px, 46vw); }
+@media (min-width: 1201px) {
+  .hero { background-image: linear-gradient(90deg, #fff 0%, #fff 56%, rgba(255,255,255,0) 62%), url(assets/hero.svg), linear-gradient(135deg, #ffffff 0%, #d6eaf8 100%);
+    background-size: 100% 100%, min(34vw, 500px) auto, cover; background-position: 0 0, right 3vw center, center; }
+}
+@media (max-width: 860px) {
+  .hero { min-height: 70vh;
+    background-image: linear-gradient(transparent, transparent), url(assets/hero.svg), linear-gradient(135deg, #ffffff 0%, #d6eaf8 100%);
+    background-size: 100% 100%, min(420px, 88vw) auto, cover; background-position: 0 0, center bottom 40px, center; }
+  .hero-inner { padding-bottom: calc(min(420px, 88vw) * 0.9375 + 80px); }
+  .hero h1, .lead { max-width: none; }
+}
 .actions { display: flex; flex-wrap: wrap; gap: 16px; margin: 0; }
 
 /* Privacy */
@@ -68,7 +81,6 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .panel.reverse .panel-text { order: 2; }
 .panel.reverse .panel-visual { order: 1; }
-.panel-visual { mix-blend-mode: multiply; }
 .panel-visual img { width: 100%; }
 .kicker {
   color: #005a9e; font-weight: 600; font-size: 16px;
@@ -105,24 +117,13 @@ img { max-width: 100%; height: auto; display: block; }
 @media (max-width: 860px) {
   .nav { display: none; }
   .header-inner { justify-content: space-between; }
-  .hero { min-height: 70vh; background-position: 70% center, center; }
   .panel { min-height: 0; }
   .panel-inner { grid-template-columns: 1fr; gap: 32px; padding-top: 64px; padding-bottom: 64px; }
   .panel.reverse .panel-text, .panel.reverse .panel-visual { order: 0; }
   .cta h2 { font-size: 28px; }
 }
 
-/* Rework 2: aligned hero, artwork kept clear of text, blended panel backgrounds */
-.hero-inner { width: 100%; }
-.hero {
-  background-color: #fff;
-  background-image: linear-gradient(90deg, #fff 0%, #fff 52%, rgba(255,255,255,0) 66%), url(assets/hero.svg), linear-gradient(135deg, #ffffff 0%, #d6eaf8 100%);
-  background-size: 100% 100%, auto 100%, cover;
-  background-position: 0 0, right center, center;
-  background-repeat: no-repeat;
-  background-blend-mode: normal, multiply, normal;
-}
-.hero h1, .lead { max-width: 640px; }
+/* Blended panel backgrounds */
 .panel { background-repeat: no-repeat; }
 .panel-intelliphp, .panel-phptools {
   background-image: linear-gradient(90deg, #fff 0%, #fff 50%, rgba(255,255,255,0) 64%), url(assets/intelliphp-bg.svg), linear-gradient(90deg, #fff 0%, #fff 45%, #eef6fc 100%);
@@ -136,17 +137,5 @@ img { max-width: 100%; height: auto; display: block; }
   background-blend-mode: normal, multiply, normal;
 }
 @media (max-width: 860px) {
-  /* Stacked: artwork sits below the text block, faded at its top edge */
-  .hero { background-image: linear-gradient(180deg, #fff 0%, #fff 60%, rgba(255,255,255,0) 72%), url(assets/hero.svg), linear-gradient(135deg, #ffffff 0%, #d6eaf8 100%);
-    background-size: 100% 100%, 100% auto, cover; background-position: 0 0, center bottom, center; }
-  .hero-inner { padding-bottom: 240px; }
   .panel-intelliphp, .panel-phptools, .panel-mcp { background-image: linear-gradient(180deg, #fff 0%, #eef6fc 100%); background-size: cover; background-blend-mode: normal; }
-}
-
-/* Rework 3: hero text column always left of the white cover's fade start (58%) */
-.hero h1, .lead { max-width: min(640px, 46vw); }
-.hero { background-image: linear-gradient(90deg, #fff 0%, #fff 58%, rgba(255,255,255,0) 70%), url(assets/hero.svg), linear-gradient(135deg, #ffffff 0%, #d6eaf8 100%); }
-@media (max-width: 860px) {
-  .hero h1, .lead { max-width: none; }
-  .hero { background-image: linear-gradient(180deg, #fff 0%, #fff 60%, rgba(255,255,255,0) 72%), url(assets/hero.svg), linear-gradient(135deg, #ffffff 0%, #d6eaf8 100%); }
 }

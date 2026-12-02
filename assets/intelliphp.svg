@@ -1,17 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400">
-<rect x="0.5" y="0.5" width="559" height="399" fill="#fff" stroke="#c8dff0"/>
-<rect x="0" y="0" width="560" height="32" fill="#e8f3fb"/>
-<circle cx="18" cy="16" r="5" fill="#9cc8e8"/><circle cx="36" cy="16" r="5" fill="#9cc8e8"/><circle cx="54" cy="16" r="5" fill="#9cc8e8"/>
-<g font-family="monospace" font-size="12" fill="#9ab"><text x="14" y="62">1</text><text x="14" y="90">2</text><text x="14" y="118">3</text><text x="14" y="146">4</text><text x="14" y="174">5</text><text x="14" y="202">6</text><text x="14" y="230">7</text><text x="14" y="258">8</text></g>
-<g fill="#cfe3f2"><rect x="44" y="52" width="70" height="12"/><rect x="122" y="52" width="150" height="12"/>
-<rect x="64" y="80" width="110" height="12"/><rect x="182" y="80" width="200" height="12"/>
-<rect x="64" y="108" width="90" height="12"/><rect x="162" y="108" width="120" height="12"/>
-<rect x="84" y="136" width="230" height="12"/></g>
-<rect x="44" y="52" width="70" height="12" fill="#7fb9e3"/><rect x="64" y="108" width="90" height="12" fill="#7fb9e3"/>
-<rect x="84" y="164" width="60" height="12" fill="#cfe3f2"/>
-<rect x="148" y="160" width="2" height="20" fill="#007acc"/>
-<g fill="none" stroke="#007acc" stroke-width="2" stroke-dasharray="6 5"><rect x="152" y="164" width="230" height="12" fill="#e3f0fa"/><rect x="84" y="192" width="300" height="12" fill="#e3f0fa"/><rect x="84" y="220" width="180" height="12" fill="#e3f0fa"/></g>
-<rect x="64" y="248" width="20" height="12" fill="#cfe3f2"/>
-<rect x="380" y="300" width="160" height="80" fill="#007acc"/>
-<g fill="#fff"><rect x="396" y="318" width="90" height="10"/><rect x="396" y="338" width="128" height="8" opacity=".6"/><rect x="396" y="354" width="100" height="8" opacity=".6"/></g>
+<defs>
+<linearGradient id="ed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123a63"/><stop offset="1" stop-color="#0b2a4a"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b4a7a"/><stop offset="1" stop-color="#143c66"/></linearGradient>
+<linearGradient id="pop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6f1fa"/></linearGradient>
+<linearGradient id="link" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#007acc"/><stop offset="1" stop-color="#7cc3f0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9fd2f5" stop-opacity=".7"/><stop offset="1" stop-color="#9fd2f5" stop-opacity="0"/></radialGradient>
+<radialGradient id="node" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#4fb0ee"/><stop offset="1" stop-color="#005a9e"/></radialGradient>
+</defs>
+<circle cx="300" cy="200" r="210" fill="url(#glow)"/>
+<rect x="18" y="38" width="528" height="300" rx="8" fill="#0b2a4a" opacity=".16"/>
+<rect x="16" y="30" width="528" height="300" rx="8" fill="url(#ed)"/>
+<rect x="16" y="30" width="528" height="30" rx="8" fill="url(#bar)"/><rect x="16" y="52" width="528" height="8" fill="#143c66"/>
+<circle cx="32" cy="45" r="5" fill="#f5a623"/><circle cx="48" cy="45" r="5" fill="#4f7fae"/><circle cx="64" cy="45" r="5" fill="#4f7fae"/>
+<text x="82" y="50" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#bcd6ee" text-anchor="start" textLength="79.2" lengthAdjust="spacingAndGlyphs">Invoice.php</text>
+<text x="30" y="80" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d90b3" text-anchor="start" textLength="7.2" lengthAdjust="spacingAndGlyphs">1</text>
+<text y="80" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13"><tspan x="58" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#c792ea">&lt;?php</tspan></text>
+<text x="30" y="102" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d90b3" text-anchor="start" textLength="7.2" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="30" y="124" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d90b3" text-anchor="start" textLength="7.2" lengthAdjust="spacingAndGlyphs">3</text>
+<text y="124" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13"><tspan x="58" textLength="85.8" lengthAdjust="spacingAndGlyphs" fill="#c792ea">final class</tspan><tspan x="151.6" textLength="54.6" lengthAdjust="spacingAndGlyphs" fill="#7cc3f0">Invoice</tspan></text>
+<text x="30" y="146" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d90b3" text-anchor="start" textLength="7.2" lengthAdjust="spacingAndGlyphs">4</text>
+<text y="146" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13"><tspan x="58" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="#e6f1fa">{</tspan></text>
+<text x="30" y="168" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d90b3" text-anchor="start" textLength="7.2" lengthAdjust="spacingAndGlyphs">5</text>
+<text y="168" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13"><tspan x="89.2" textLength="101.4" lengthAdjust="spacingAndGlyphs" fill="#c792ea">private array</tspan><tspan x="198.4" textLength="93.6" lengthAdjust="spacingAndGlyphs" fill="#e6f1fa">$lines = [];</tspan></text>
+<text x="30" y="190" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d90b3" text-anchor="start" textLength="7.2" lengthAdjust="spacingAndGlyphs">6</text>
+<text x="30" y="212" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d90b3" text-anchor="start" textLength="7.2" lengthAdjust="spacingAndGlyphs">7</text>
+<text y="212" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13"><tspan x="89.2" textLength="117" lengthAdjust="spacingAndGlyphs" fill="#c792ea">public function</tspan><tspan x="214" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#7cc3f0">total</tspan><tspan x="253" textLength="23.4" lengthAdjust="spacingAndGlyphs" fill="#e6f1fa">():</tspan><tspan x="284.2" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#c792ea">float</tspan></text>
+<text x="30" y="234" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d90b3" text-anchor="start" textLength="7.2" lengthAdjust="spacingAndGlyphs">8</text>
+<text y="234" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13"><tspan x="89.2" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="#e6f1fa">{</tspan></text>
+<text x="30" y="256" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d90b3" text-anchor="start" textLength="7.2" lengthAdjust="spacingAndGlyphs">9</text>
+<rect x="24" y="241" width="512" height="21" fill="#1d5285" opacity=".55"/>
+<text y="256" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13"><tspan x="120.4" textLength="46.8" lengthAdjust="spacingAndGlyphs" fill="#c792ea">return</tspan><tspan x="175" textLength="78" lengthAdjust="spacingAndGlyphs" fill="#e6f1fa">array_sum(</tspan><tspan x="253" textLength="109.2" lengthAdjust="spacingAndGlyphs" fill="#7f9bb8" font-style="italic">$this-&gt;lines);</tspan></text>
+<rect x="252" y="243" width="2" height="17" fill="#f5a623"/>
+<text x="30" y="278" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d90b3" text-anchor="start" textLength="14.4" lengthAdjust="spacingAndGlyphs">10</text>
+<text y="278" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13"><tspan x="89.2" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="#e6f1fa">}</tspan></text>
+<text x="30" y="300" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#6d90b3" text-anchor="start" textLength="14.4" lengthAdjust="spacingAndGlyphs">11</text>
+<text y="300" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13"><tspan x="58" textLength="7.8" lengthAdjust="spacingAndGlyphs" fill="#e6f1fa">}</tspan></text>
+<rect x="30" y="350" width="44" height="26" rx="5" fill="url(#pop)" stroke="#9cc4e4" stroke-width="1.5"/>
+<text x="52" y="368" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#0b2a4a" text-anchor="middle" textLength="23.4" lengthAdjust="spacingAndGlyphs" font-weight="bold">Tab</text>
+<text x="82" y="368" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="12" fill="#0b2a4a" text-anchor="start" textLength="64.8" lengthAdjust="spacingAndGlyphs">to accept</text>
+<rect x="302" y="350" width="210" height="40" rx="8" fill="#0b2a4a" opacity=".16"/>
+<rect x="300" y="344" width="210" height="40" rx="8" fill="url(#pop)"/>
+<rect x="314" y="352" width="24" height="24" rx="3" fill="#0b2a4a"/><rect x="320" y="358" width="12" height="12" rx="1" fill="#f5a623"/>
+<path d="M318 349v3M326 349v3M334 349v3M318 376v3M326 376v3M334 376v3M311 356h3M311 364h3M311 372h3M338 356h3M338 364h3M338 372h3" stroke="#0b2a4a" stroke-width="2"/>
+<text x="350" y="369" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#0b2a4a" text-anchor="start" textLength="117" lengthAdjust="spacingAndGlyphs">on your machine</text>
 </svg>
