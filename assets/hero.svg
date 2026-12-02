@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice">
+<g fill="none" stroke="#9cc8e8" stroke-width="2" opacity=".7">
+<path d="M760 0 L1440 680"/><path d="M880 0 L1440 560"/><path d="M1000 0 L1440 440"/><path d="M640 0 L1440 800"/><path d="M1120 0 L1440 320"/>
+</g>
+<g fill="#b9dbf2">
+<rect x="900" y="180" width="320" height="14"/><rect x="940" y="214" width="240" height="14"/><rect x="940" y="248" width="380" height="14"/>
+<rect x="980" y="282" width="200" height="14"/><rect x="940" y="316" width="300" height="14"/><rect x="900" y="350" width="120" height="14"/>
+<rect x="900" y="420" width="260" height="14"/><rect x="940" y="454" width="340" height="14"/><rect x="980" y="488" width="180" height="14"/><rect x="940" y="522" width="280" height="14"/><rect x="900" y="556" width="120" height="14"/>
+</g>
+<g fill="#7fb9e3"><rect x="940" y="248" width="80" height="14"/><rect x="940" y="454" width="60" height="14"/><rect x="980" y="282" width="40" height="14"/></g>
+<circle cx="1260" cy="620" r="90" fill="none" stroke="#9cc8e8" stroke-width="2"/><circle cx="1260" cy="620" r="40" fill="#cfe6f6"/>
+</svg>
